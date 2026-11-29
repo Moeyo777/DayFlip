@@ -1,0 +1,93 @@
+:root{--accent:#e30000;--sat:#0066cc;interpolate-size:allow-keywords}
+html{scroll-behavior:smooth}
+body{margin:0;background:#000;color:#f5f5f7;font-family:'Inter Tight','Noto Sans KR',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:#e3000033}
+a{color:inherit}a:hover{color:inherit}
+:focus-visible{outline:3px solid #2997ff;outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,32px);box-sizing:border-box}
+.sheet{background:#fff;color:#1d1d1f;border-radius:clamp(24px,3vw,40px);overflow:hidden;position:relative}
+.perf{height:10px;margin:18px clamp(24px,4vw,48px) 0;background:radial-gradient(circle,#000 0 3.5px,transparent 4px) 0 0/22px 10px repeat-x}
+.eyebrow{font-size:15px;font-weight:600;letter-spacing:-.01em;color:#6e6e73;margin:0}
+.h2{font-size:clamp(40px,5.4vw,72px);line-height:1.06;letter-spacing:-.045em;font-weight:800;margin:0}
+.lead{font-size:clamp(16px,1.3vw,18px);line-height:1.7;color:#6e6e73;margin:0;letter-spacing:-.01em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:999px;background:#f0f0f2;color:#3a3a3c;font-size:14px;font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-size:16px;font-weight:600;text-decoration:none;letter-spacing:-.01em;box-sizing:border-box;transition:background-color .15s ease,transform .12s ease}
+.btn:active{transform:scale(.97)}
+.btn-dark{background:#000;color:#fff}.btn-dark:hover{background:#2c2c2e;color:#fff}
+.btn-light{background:#f0f0f2;color:#1d1d1f}.btn-light:hover{background:#e4e4e8;color:#1d1d1f}
+.btn-white{background:#fff;color:#000}.btn-white:hover{background:#e8e8ed;color:#000}
+.btn-ghost{background:#1c1c1e;color:#f5f5f7}.btn-ghost:hover{background:#2c2c2e;color:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.nav a{text-decoration:none;color:#aeaeb2}.nav a:hover{color:#fff}
+.fav{text-decoration:none;color:#1d1d1f}.fav:hover{background:#fafafa}
+.foot a{text-decoration:none;color:#98989d}.foot a:hover{color:#fff}
+summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
+details[open] .plus{transform:rotate(45deg)}
+.plus{transition:transform .2s ease}
+details::details-content{block-size:0;overflow:hidden;transition:block-size .32s cubic-bezier(.16,1,.3,1),content-visibility .32s allow-discrete}
+details[open]::details-content{block-size:auto}
+
+/* 날짜 색 */
+.c-sun{color:var(--accent)}.c-sat{color:var(--sat)}.c-ink{color:#1d1d1f}
+
+/* 찢기: 절취선에 걸려 잠깐 들렸다가(감속) 떨어진다(가속) */
+.tear,.tear-hero{transform-origin:12% 0;animation:tear .95s .15s both}
+.tear-hero{animation-delay:.35s}
+.yday-sheet{z-index:2}
+@keyframes tear{
+0%{transform:none;box-shadow:0 1px 2px rgba(0,0,0,.08);animation-timing-function:cubic-bezier(.16,1,.3,1)}
+32%{transform:translateY(6px) rotate(-3deg);box-shadow:0 22px 36px -12px rgba(0,0,0,.35);opacity:1;animation-timing-function:cubic-bezier(.55,0,.85,.35)}
+100%{transform:translate(-36px,115%) rotate(-17deg);box-shadow:0 30px 50px -16px rgba(0,0,0,.3);opacity:0;visibility:hidden}
+}
+.rehang{animation:rehang .22s ease-out both}
+@keyframes rehang{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+
+/* 공휴일 주간: 보이면 연휴가 빨갛게 물든다 */
+.wk-day,.wk-note{transition:color .5s ease,opacity .5s ease}
+.wk-note.hol{opacity:0}
+.lit .hol{color:var(--accent)}
+.lit .wk-note.hol{opacity:1}
+
+/* 기능1: 칩을 고르면 종이의 해당 부위가 밝아진다 */
+.chip-btn{border:0;font:inherit;font-size:14px;font-weight:500;min-height:44px;cursor:pointer;transition:background-color .25s ease,color .25s ease}
+.chip-btn[aria-pressed="true"]{background:#1d1d1f;color:#fff}
+.f1card{--paper:#fff;--ink:#1d1d1f;--soft:#6e6e73;--rule:#e5e5ea;--red:var(--accent);--hl:#e3000026}
+.f1card.dark{--paper:#1c1c1e;--ink:#f5f5f7;--soft:#98989d;--rule:#3a3a3c;--red:#ff453a;--hl:#ff453a26}
+.f1-paper{background:var(--paper);color:var(--ink);transition:background-color .45s ease,color .45s ease}
+.f1-red{color:var(--red);transition:color .45s ease}
+.spot{border-radius:6px;color:var(--soft);background-color:transparent;box-shadow:0 0 0 0 transparent;transition:background-color .3s ease,box-shadow .3s ease,color .3s ease}
+.spot.ink{color:var(--ink)}
+.spot.on{background-color:var(--hl);box-shadow:0 0 0 3px var(--hl);color:var(--ink)}
+.spot.on .sun{animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* 단축키: 차례로 눌리는 키캡 */
+.cap{background:#2c2c2e;box-shadow:inset 0 -3px 0 #000;transition:transform .1s ease,box-shadow .1s ease,background-color .1s ease}
+.cap.on{transform:translateY(3px);box-shadow:inset 0 0 0 #000;background:#48484a}
+.keycard{background:#141414;transition:background-color .3s ease}
+.keycard.act{background:#1f1f21}
+
+/* 개인정보: 밖으로 나가는 건 두 갈래뿐 */
+.line{position:relative;height:12px;overflow:hidden;background:linear-gradient(#d2d2d7,#d2d2d7) center/100% 2px no-repeat}
+.run{position:absolute;inset:0;animation:run 2.6s cubic-bezier(.45,0,.55,1) infinite}
+.run i{position:absolute;left:0;top:2px;width:8px;height:8px;border-radius:50%;background:#1d1d1f}
+@keyframes run{from{transform:translateX(-8px)}to{transform:translateX(100%)}}
+
+/* 푸터 위: 흘러가는 날들 */
+.marq{display:flex;width:max-content;animation:marq 70s linear infinite}
+@keyframes marq{to{transform:translateX(-50%)}}
+.idle .run,.idle .marq{animation-play-state:paused}
+
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.spot.on .sun,.run,.marq{animation:none}
+.cap.on{transform:none}
+.tear,.tear-hero{animation:fadeaway .4s .15s both}
+.tear-hero{animation-delay:.2s}
+@keyframes fadeaway{to{opacity:0;visibility:hidden}}
+.rehang{animation:fadein .2s both}
+@keyframes fadein{from{opacity:0}}
+.btn:active{transform:none}
+.plus{transition:none}
+}

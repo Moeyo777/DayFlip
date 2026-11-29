@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>데이플립 DayFlip · 하루 한 장 넘기는 일력 시작 페이지</title>
+<meta name="description" content="데이플립은 벽에 걸린 일력처럼 생긴 무료 브라우저 시작 페이지예요. 날짜와 음력, 시계와 날씨, 공휴일과 D-day, 검색창과 자주 가는 곳을 종이 한 장에 모았어요. 설치·가입 없이, 기록은 내 브라우저에만.">
+<!-- 주소를 옮기면(예: Cloudflare) 이 파일과 sitemap.xml, robots.txt 의 https://moeyo777.github.io/DayFlip/landing/ 을 모두 바꾸세요 -->
+<link rel="canonical" href="https://moeyo777.github.io/DayFlip/landing/">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DayFlip 데이플립">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="데이플립 · 새 탭을 열 때마다 오늘 한 장">
+<meta property="og:description" content="일력처럼 하루 한 장 넘기는 무료 브라우저 시작 페이지. 음력·공휴일·날씨·D-day를 종이 한 장에.">
+<meta property="og:url" content="https://moeyo777.github.io/DayFlip/landing/">
+<meta property="og:image" content="https://moeyo777.github.io/DayFlip/landing/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="데이플립 일력 종이와 '새 탭을 열 때마다 오늘 한 장' 문구">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "DayFlip 데이플립",
+  "alternateName": ["DayFlip", "데이플립"],
+  "url": "https://moeyo777.github.io/DayFlip/",
+  "description": "벽에 걸린 일력처럼 하루 한 장씩 넘기는 브라우저 시작 페이지. 음력, 한국·미국 공휴일, 날씨, 기념일과 D-day, 검색창과 자주 가는 곳을 한 장에 모았습니다.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Chrome, Edge 등 웹 브라우저",
+  "inLanguage": ["ko", "en"],
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "image": "https://moeyo777.github.io/DayFlip/landing/og.png",
+  "sameAs": ["https://github.com/Moeyo777/DayFlip"]
+}
+</script>
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<!-- 내비게이션 -->
+<header class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px">
+<a href="#top" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; font-weight: 800; font-size: 19px; letter-spacing: -.03em">
+<svg width="32" height="32" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#0A0A0A"/><rect x="106" y="86" width="300" height="340" rx="32" fill="none" stroke="#FFFFFF" stroke-width="16"/><path d="M106 150V118A32 32 0 0 1 138 86H374A32 32 0 0 1 406 118V150Z" fill="#FFFFFF"/><g fill="none" stroke="#FFFFFF" stroke-width="26"><path d="M150 231H200.5A28.5 28.5 0 0 1 200.5 288H180M200.5 288A28.5 28.5 0 0 1 200.5 345H150"/><path d="M270 231H320.5A28.5 28.5 0 0 1 340.3 280L280 345H362"/></g><rect x="140" y="284" width="232" height="8" fill="#0A0A0A"/></svg>
+DayFlip
+</a>
+<nav class="nav" aria-label="주요 메뉴" style="display: flex; flex-wrap: wrap; gap: clamp(16px,2.4vw,32px); font-size: 15px; font-weight: 500">
+<a href="#features">기능</a>
+<a href="#privacy">개인정보</a>
+<a href="#start">시작하기</a>
+<a href="#faq">FAQ</a>
+</nav>
+<a class="btn btn-white" href="https://moeyo777.github.io/DayFlip/" style="min-height: 40px; padding: 0 18px; font-size: 14px">데이플립 열기</a>
+</header>
+
+<main id="top" class="wrap" style="display: flex; flex-direction: column; gap: 24px">
+
+<!-- 히어로 시트 -->
+<section class="sheet" aria-labelledby="hero-title">
+<div class="perf" aria-hidden="true"></div>
+<div style="padding: clamp(56px,8vw,112px) clamp(24px,6vw,96px) 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
+<p class="eyebrow">브라우저 시작 페이지 · 일력(日曆)</p>
+<h1 id="hero-title" style="margin: 0; font-size: clamp(48px,7.6vw,108px); line-height: 1.02; letter-spacing: -.055em; font-weight: 800">새 탭을 열 때마다<br>오늘 한 장.</h1>
+<p class="lead" style="max-width: 600px">데이플립은 벽에 걸린 일력처럼 생긴 시작 페이지예요. 날짜와 음력, 시계와 날씨, 검색창과 자주 가는 곳을 종이 한 장 위에 모았어요. 하루가 지나면 어제는 찢겨 나가고 오늘이 놓여요.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px">
+<a class="btn btn-dark" href="https://moeyo777.github.io/DayFlip/">데이플립 열기</a>
+<a class="btn btn-light" href="https://github.com/Moeyo777/DayFlip">GitHub에서 소스 보기</a>
+</div>
+<p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; font-size: 14px; color: #6e6e73">
+<span>설치·가입 없음</span><span>기록은 내 브라우저에만</span><span>한국어 / English</span>
+</p>
+</div>
+
+<!-- 제품 목업: 시트 하단으로 흘러나감 -->
+<div style="margin-top: clamp(48px,6vw,80px); padding: 0 clamp(12px,3vw,48px)">
+<div style="max-width: 1040px; margin: 0 auto; border: 1px solid #d2d2d7; border-bottom: 0; border-radius: 20px 20px 0 0; overflow: hidden; background: #fbfbfd">
+<div style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 16px; border-bottom: 1px solid #e5e5ea">
+<div aria-hidden="true" style="display: flex; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #d2d2d7"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #d2d2d7"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #d2d2d7"></span></div>
+<div style="flex: 1; max-width: 340px; margin: 0 auto; height: 28px; border-radius: 999px; background: #eeeef0; font-size: 13px; color: #636366; display: flex; align-items: center; justify-content: center">새 탭 · 데이플립</div>
+<div style="width: 42px" aria-hidden="true"></div>
+</div>
+<div style="background: #e8e8ed; padding: clamp(20px,4vw,56px); display: flex; flex-wrap: wrap; gap: clamp(24px,4vw,56px); align-items: flex-start; text-align: left">
+
+<!-- 일력 종이 -->
+<div style="flex: 1 1 280px; max-width: 360px; margin: 0 auto">
+<div style="height: 22px; background: #1d1d1f; border-radius: 10px 10px 0 0; display: flex; justify-content: space-around; align-items: center" aria-hidden="true"><span style="width: 8px; height: 8px; border-radius: 50%; background: #48484a"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #48484a"></span></div>
+<div data-watch="hero" style="position: relative">
+<div style="background: #fff; padding: 24px 28px 28px; color: #1d1d1f">
+<div style="display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; color: #6e6e73"><span><span data-d="today.year"></span>년 <span data-d="today.month"></span>월</span><span><span data-d="today.doy"></span>번째 날</span></div>
+<div data-d="today.day" data-c="today" style="font-family: 'Inter Tight', sans-serif; font-size: clamp(112px,12vw,168px); font-weight: 800; letter-spacing: -.06em; line-height: .92; margin: 16px 0 8px"></div>
+<div data-d="today.weekday" data-c="today" style="font-size: 22px; font-weight: 700; letter-spacing: -.03em"></div>
+<div style="height: 1px; background: #e5e5ea; margin: 24px 0 16px"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<span data-d="today.lunar" style="font-size: 14px; color: #6e6e73"></span>
+<span data-d="time" style="font-size: 36px; font-weight: 700; letter-spacing: -.04em; font-variant-numeric: tabular-nums"></span>
+</div>
+</div>
+<!-- 어제 종이: 화면에 들어오면 한 번 찢겨 나가며 오늘을 드러냄 (JS가 켬) -->
+<div id="yday-sheet" class="yday-sheet" hidden aria-hidden="true" style="position: absolute; inset: 0; box-sizing: border-box; background: #fff; padding: 24px 28px 28px; color: #1d1d1f">
+<div style="display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; color: #6e6e73"><span><span data-d="yday.year"></span>년 <span data-d="yday.month"></span>월</span><span><span data-d="yday.doy"></span>번째 날</span></div>
+<div data-d="yday.day" data-c="yday" style="font-family: 'Inter Tight', sans-serif; font-size: clamp(112px,12vw,168px); font-weight: 800; letter-spacing: -.06em; line-height: .92; margin: 16px 0 8px"></div>
+<div data-d="yday.weekday" data-c="yday" style="font-size: 22px; font-weight: 700; letter-spacing: -.03em"></div>
+<div style="height: 1px; background: #e5e5ea; margin: 24px 0 16px"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<span data-d="yday.lunar" style="font-size: 14px; color: #6e6e73"></span>
+<span data-d="time" style="font-size: 36px; font-weight: 700; letter-spacing: -.04em; font-variant-numeric: tabular-nums"></span>
+</div>
+</div>
+</div>
+<div aria-hidden="true" style="height: 6px; margin: 0 6px; background: #dcdce1; border-radius: 0 0 6px 6px"></div>
+<div aria-hidden="true" style="height: 6px; margin: 0 12px; background: #d2d2d7; border-radius: 0 0 6px 6px"></div>
+</div>
+
+<!-- 오른쪽: 검색, 자주 가는 곳, 메모 (모양만 보여 주는 견본) -->
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="position: relative">
+<label for="mock-search" class="sr">Google 검색 (견본)</label>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6e6e73" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="position: absolute; left: 20px; top: 18px"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+<input id="mock-search" type="search" placeholder="Google 검색  ( / )" style="width: 100%; box-sizing: border-box; height: 56px; border: 0; border-radius: 999px; background: #fff; padding: 0 24px 0 52px; font: inherit; font-size: 16px; color: #1d1d1f">
+</div>
+<div>
+<p style="margin: 0 0 12px; font-size: 14px; font-weight: 600; color: #56565b">자주 가는 곳</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px">
+<a class="fav" href="https://www.google.com" style="display: flex; align-items: center; gap: 10px; padding: 12px; min-height: 44px; box-sizing: border-box; background: #fff; border-radius: 14px; font-size: 14px; font-weight: 600"><span aria-hidden="true" style="width: 30px; height: 30px; flex: none; border-radius: 7px; background: #dcdce1; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; color: #3a3a3c">G</span><span style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">Google</span><kbd style="font: inherit; font-size: 12px; color: #6e6e73">1</kbd></a>
+<a class="fav" href="https://mail.google.com" style="display: flex; align-items: center; gap: 10px; padding: 12px; min-height: 44px; box-sizing: border-box; background: #fff; border-radius: 14px; font-size: 14px; font-weight: 600"><span aria-hidden="true" style="width: 30px; height: 30px; flex: none; border-radius: 7px; background: #dcdce1; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; color: #3a3a3c">M</span><span style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">Gmail</span><kbd style="font: inherit; font-size: 12px; color: #6e6e73">2</kbd></a>
+<a class="fav" href="https://www.youtube.com" style="display: flex; align-items: center; gap: 10px; padding: 12px; min-height: 44px; box-sizing: border-box; background: #fff; border-radius: 14px; font-size: 14px; font-weight: 600"><span aria-hidden="true" style="width: 30px; height: 30px; flex: none; border-radius: 7px; background: #dcdce1; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; color: #3a3a3c">Y</span><span style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">YouTube</span><kbd style="font: inherit; font-size: 12px; color: #6e6e73">3</kbd></a>
+<a class="fav" href="https://music.youtube.com" style="display: flex; align-items: center; gap: 10px; padding: 12px; min-height: 44px; box-sizing: border-box; background: #fff; border-radius: 14px; font-size: 14px; font-weight: 600"><span aria-hidden="true" style="width: 30px; height: 30px; flex: none; border-radius: 7px; background: #dcdce1; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; color: #3a3a3c">♪</span><span style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">YouTube Music</span><kbd style="font: inherit; font-size: 12px; color: #6e6e73">4</kbd></a>
+<a class="fav" href="https://www.naver.com" style="display: flex; align-items: center; gap: 10px; padding: 12px; min-height: 44px; box-sizing: border-box; background: #fff; border-radius: 14px; font-size: 14px; font-weight: 600"><span aria-hidden="true" style="width: 30px; height: 30px; flex: none; border-radius: 7px; background: #dcdce1; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; color: #3a3a3c">N</span><span style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">네이버</span><kbd style="font: inherit; font-size: 12px; color: #6e6e73">5</kbd></a>
+<span style="display: flex; align-items: center; gap: 10px; padding: 12px; min-height: 44px; box-sizing: border-box; background: #fff; border-radius: 14px; font-size: 14px; font-weight: 600; color: #1d1d1f"><span aria-hidden="true" style="width: 30px; height: 30px; flex: none; border-radius: 7px; background: #dcdce1; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; color: #3a3a3c">+</span><span>추가</span></span>
+</div>
+</div>
+<div>
+<label for="mock-memo" style="display: block; margin: 0 0 12px; font-size: 14px; font-weight: 600; color: #56565b">오늘의 메모</label>
+<textarea id="mock-memo" rows="2" placeholder="한두 줄 적어 두면, 자정에 오늘 종이와 함께 넘어가요." style="width: 100%; box-sizing: border-box; border: 0; border-radius: 14px; background: #fff; padding: 14px 16px; font: inherit; font-size: 15px; line-height: 1.6; color: #1d1d1f; resize: none"></textarea>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 소개 영상: 31초, 음악 포함 -->
+<section id="film" aria-labelledby="film-title" style="padding: clamp(96px,12vw,160px) 0 0; display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center">
+<p class="eyebrow" style="color: #98989d">소개 영상 · 31초</p>
+<h2 id="film-title" class="h2" style="color: #f5f5f7">31초 안에 보는 데이플립.</h2>
+<p class="lead" style="color: #98989d; max-width: 560px">숫자 하나가 오늘의 한 장이 되기까지. 소리를 켜고 재생해 보세요.</p>
+<video src="media/dayflip-intro.mp4" poster="media/dayflip-intro-poster.jpg" controls playsinline preload="metadata" aria-label="데이플립 소개 영상, 31초, 음악 포함" style="display: block; width: 100%; max-width: 1040px; aspect-ratio: 16 / 9; margin-top: 24px; border-radius: clamp(16px,2vw,28px); background: #0a0a0a"></video>
+</section>
+
+<!-- 검은 띠: 찢기 -->
+<section aria-labelledby="tear-title" style="padding: clamp(96px,12vw,160px) 0; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 24px">
+<div aria-hidden="true" style="position: relative; width: 200px; height: 236px; margin-bottom: 32px">
+<div style="position: absolute; inset: 14px 10px -10px; background: #2c2c2e; border-radius: 16px"></div>
+<div style="position: absolute; inset: 7px 5px -5px; background: #48484a; border-radius: 16px"></div>
+<div style="position: absolute; inset: 0; background: #fff; border-radius: 16px; overflow: hidden; color: #1d1d1f">
+<div style="height: 18px; background: #3a3a3c"></div>
+<div style="padding: 18px 20px; text-align: left; font-size: 13px; font-weight: 600; color: #6e6e73"><span data-d="today.month"></span>월 · 오늘</div>
+<div data-d="today.day" data-c="today" style="font-size: 104px; font-weight: 800; letter-spacing: -.06em; line-height: .9"></div>
+<div data-d="today.weekday" data-c="today" style="margin-top: 12px; font-size: 17px; font-weight: 700"></div>
+</div>
+<div id="band-sheet" style="position: absolute; inset: 0; background: #fff; border-radius: 16px; overflow: hidden; color: #1d1d1f; box-shadow: 0 1px 0 rgba(0,0,0,.2)">
+<div style="height: 18px; background: #3a3a3c"></div>
+<div style="padding: 18px 20px; text-align: left; font-size: 13px; font-weight: 600; color: #6e6e73"><span data-d="yday.month"></span>월 · 어제</div>
+<div data-d="yday.day" data-c="yday" style="font-size: 104px; font-weight: 800; letter-spacing: -.06em; line-height: .9"></div>
+<div data-d="yday.weekday" data-c="yday" style="margin-top: 12px; font-size: 17px; font-weight: 700"></div>
+</div>
+</div>
+<h2 id="tear-title" style="margin: 0; max-width: 820px; font-size: clamp(28px,3.6vw,48px); line-height: 1.22; letter-spacing: -.04em; font-weight: 800">어제는 찢어 내고, 오늘만 남깁니다.</h2>
+<p class="lead" style="color: #98989d; max-width: 560px">그날 처음 페이지를 여는 순간 어제 종이가 떨어지고 오늘 종이가 놓여요. 어제 적은 메모도 함께 정리돼요.</p>
+<button id="band-btn" type="button" class="btn btn-ghost" hidden style="border: 0; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; margin-top: 8px">어제 종이 찢기</button>
+</section>
+
+<!-- 기능 1: 오늘의 종이 -->
+<section id="features" class="sheet" aria-labelledby="f1-title">
+<div class="perf" aria-hidden="true"></div>
+<div style="padding: clamp(56px,8vw,112px) clamp(24px,6vw,96px); display: flex; flex-wrap: wrap; align-items: center; gap: clamp(40px,6vw,96px)">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p class="eyebrow">오늘의 종이</p>
+<h2 id="f1-title" class="h2">날짜 한 장에<br>필요한 건 다.</h2>
+<p class="lead">크게 쓴 날짜와 요일 아래에 음력, 올해의 몇 번째 날인지, 지금 시각을 담았어요. 고른 도시의 기온과 날씨도 시계 옆에 함께 보여요. 한국은 °C, 미국은 °F가 먼저 나와요.</p>
+<div class="chips" style="margin-top: 8px">
+<button type="button" class="chip chip-btn" data-chip="0" aria-pressed="false">음력 날짜</button>
+<button type="button" class="chip chip-btn" data-chip="1" aria-pressed="false">올해의 n번째 날</button>
+<button type="button" class="chip chip-btn" data-chip="2" aria-pressed="false">실시간 시계</button>
+<button type="button" class="chip chip-btn" data-chip="3" aria-pressed="false">도시별 날씨</button>
+<button type="button" class="chip chip-btn" data-chip="4" aria-pressed="false">라이트·다크 자동</button>
+</div>
+</div>
+<div class="f1card" data-watch="f1" style="flex: 1 1 420px; min-width: 0; background: #f0f0f2; border-radius: 28px; padding: clamp(32px,5vw,64px) clamp(20px,4vw,48px); display: flex; justify-content: center">
+<div style="width: 100%; max-width: 320px">
+<div style="height: 20px; background: #1d1d1f; border-radius: 10px 10px 0 0"></div>
+<div class="f1-paper" style="padding: 22px 26px 26px; box-shadow: 0 18px 40px -24px rgba(0,0,0,.35)">
+<div style="display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 600; color: var(--soft)"><span>2026년 9월</span><span class="spot" data-spot="1" style="padding: 2px 6px; margin-right: -6px">268번째 날</span></div>
+<div class="f1-red" style="font-size: 148px; font-weight: 800; letter-spacing: -.06em; line-height: .92; margin: 14px 0 6px">25</div>
+<div class="f1-red" style="display: flex; align-items: baseline; gap: 10px"><span style="font-size: 21px; font-weight: 700">금요일</span><span style="font-size: 15px; font-weight: 700">추석</span></div>
+<div style="height: 1px; background: var(--rule); margin: 20px 0 14px"></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<span class="spot" data-spot="0" style="padding: 2px 6px; margin-left: -6px; font-size: 13px">음력 8월 15일</span>
+<span class="spot ink" data-spot="2" data-d="time" style="padding: 0 6px; margin-right: -6px; font-size: 28px; font-weight: 700; letter-spacing: -.04em; font-variant-numeric: tabular-nums"></span>
+</div>
+<div class="spot" data-spot="3" style="display: inline-flex; align-items: center; gap: 6px; margin: 10px 0 0 -6px; padding: 2px 6px; font-size: 13px">
+<svg class="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+<span>서울 · 맑음 21°</span>
+</div>
+</div>
+<div style="height: 6px; margin: 0 6px; background: #dcdce1; border-radius: 0 0 6px 6px"></div>
+<div style="height: 6px; margin: 0 12px; background: #d2d2d7; border-radius: 0 0 6px 6px"></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 기능 2: 공휴일과 기념일 -->
+<section class="sheet" aria-labelledby="f2-title">
+<div class="perf" aria-hidden="true"></div>
+<div style="padding: clamp(56px,8vw,112px) clamp(24px,6vw,96px); display: flex; flex-wrap: wrap-reverse; align-items: center; gap: clamp(40px,6vw,96px)">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="background: #f0f0f2; border-radius: 24px; padding: clamp(20px,3vw,32px)">
+<p style="margin: 0 0 16px; font-size: 15px; font-weight: 700">2026년 9월 · 추석 연휴</p>
+<div data-watch="week" style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; text-align: center">
+<div style="background: #fff; border-radius: 12px; padding: 10px 0 12px; display: flex; flex-direction: column; gap: 6px"><span class="c-sun" style="font-size: 12px; font-weight: 600">일</span><span class="wk-day c-sun" style="font-size: clamp(20px,2.4vw,30px); font-weight: 800; letter-spacing: -.04em">20</span><span class="wk-note" style="font-size: 11px; font-weight: 600; min-height: 14px"></span></div>
+<div style="background: #fff; border-radius: 12px; padding: 10px 0 12px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; color: #6e6e73">월</span><span class="wk-day c-ink" style="font-size: clamp(20px,2.4vw,30px); font-weight: 800; letter-spacing: -.04em">21</span><span class="wk-note" style="font-size: 11px; font-weight: 600; min-height: 14px"></span></div>
+<div style="background: #fff; border-radius: 12px; padding: 10px 0 12px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; color: #6e6e73">화</span><span class="wk-day c-ink" style="font-size: clamp(20px,2.4vw,30px); font-weight: 800; letter-spacing: -.04em">22</span><span class="wk-note" style="font-size: 11px; font-weight: 600; min-height: 14px"></span></div>
+<div style="background: #fff; border-radius: 12px; padding: 10px 0 12px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; color: #6e6e73">수</span><span class="wk-day c-ink" style="font-size: clamp(20px,2.4vw,30px); font-weight: 800; letter-spacing: -.04em">23</span><span class="wk-note" style="font-size: 11px; font-weight: 600; min-height: 14px"></span></div>
+<div style="background: #fff; border-radius: 12px; padding: 10px 0 12px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; color: #6e6e73">목</span><span class="wk-day c-ink hol" style="font-size: clamp(20px,2.4vw,30px); font-weight: 800; letter-spacing: -.04em">24</span><span class="wk-note hol" style="font-size: 11px; font-weight: 600; min-height: 14px">연휴</span></div>
+<div style="background: #fff; border-radius: 12px; padding: 10px 0 12px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; color: #6e6e73">금</span><span class="wk-day c-ink hol" style="font-size: clamp(20px,2.4vw,30px); font-weight: 800; letter-spacing: -.04em; transition-delay: 140ms">25</span><span class="wk-note hol" style="font-size: 11px; font-weight: 600; min-height: 14px; transition-delay: 140ms">추석</span></div>
+<div style="background: #fff; border-radius: 12px; padding: 10px 0 12px; display: flex; flex-direction: column; gap: 6px"><span class="c-sat" style="font-size: 12px; font-weight: 600">토</span><span class="wk-day c-sat hol" style="font-size: clamp(20px,2.4vw,30px); font-weight: 800; letter-spacing: -.04em; transition-delay: 280ms">26</span><span class="wk-note hol" style="font-size: 11px; font-weight: 600; min-height: 14px; transition-delay: 280ms">연휴</span></div>
+</div>
+</div>
+<div style="background: #f0f0f2; border-radius: 24px; padding: 8px clamp(20px,3vw,32px)">
+<div style="display: flex; align-items: center; gap: 16px; padding: 16px 0; border-bottom: 1px solid #dcdce1">
+<span id="dd-badge" style="flex: none; min-width: 64px; height: 32px; padding: 0 10px; box-sizing: border-box; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; background: var(--accent); color: #fff; font-variant-numeric: tabular-nums">D-25</span>
+<span style="flex: 1; min-width: 0; font-size: 16px; font-weight: 700">제주 여행</span>
+<span style="font-size: 13px; color: #636366">한 번만</span>
+</div>
+<div style="display: flex; align-items: center; gap: 16px; padding: 16px 0; border-bottom: 1px solid #dcdce1">
+<span style="flex: none; min-width: 64px; height: 32px; padding: 0 10px; box-sizing: border-box; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; background: #dbe9fa; color: #004f9e">기념일</span>
+<span style="flex: 1; min-width: 0; font-size: 16px; font-weight: 700">엄마 생신</span>
+<span style="font-size: 13px; color: #636366">해마다 · 음력</span>
+</div>
+<div style="display: flex; align-items: center; gap: 16px; padding: 16px 0">
+<span style="flex: none; min-width: 64px; height: 32px; padding: 0 10px; box-sizing: border-box; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; background: #dbe9fa; color: #004f9e">기념일</span>
+<span style="flex: 1; min-width: 0; font-size: 16px; font-weight: 700">결혼기념일</span>
+<span style="font-size: 13px; color: #636366">해마다 · 양력</span>
+</div>
+</div>
+<p style="margin: 0; font-size: 13px; color: #6e6e73">기념일과 D-day는 예시예요. 설정에서 직접 추가해요.</p>
+</div>
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p class="eyebrow">공휴일 · 기념일 · D-day</p>
+<h2 id="f2-title" class="h2">빨간 날은<br>알아서 빨갛게.</h2>
+<p class="lead">일요일과 공휴일은 빨강, 토요일은 파랑. 설날·추석·부처님오신날은 음력으로 계산하고, 미국 연방 공휴일 11개도 대체 휴일까지 챙겨요. 기념일은 해마다, D-day는 한 번만. 가장 가까운 D-day를 종이 위에서 세어 드려요.</p>
+<div class="chips" style="margin-top: 8px"><span class="chip">한국 공휴일</span><span class="chip">미국 연방 공휴일</span><span class="chip">음력 기념일</span><span class="chip">D-day 카운트다운</span></div>
+</div>
+</div>
+</section>
+
+<!-- 검은 띠: 단축키와 편집 -->
+<section aria-labelledby="keys-title" style="padding: clamp(96px,12vw,160px) 0; display: flex; flex-direction: column; gap: 56px">
+<div style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 20px">
+<p class="eyebrow" style="color: #98989d">자주 가는 곳 · 단축키</p>
+<h2 id="keys-title" class="h2" style="color: #f5f5f7">손이 먼저 가는 페이지.</h2>
+<p class="lead" style="color: #98989d; max-width: 600px">자주 가는 곳은 아홉 개까지. 편집을 누르면 그 자리에서 추가하고, 이름을 바꾸고, 순서를 옮겨요. 실수로 지워도 20초 안에 되돌릴 수 있어요.</p>
+</div>
+<div data-watch="keys" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div class="keycard" style="border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<kbd class="cap" style="align-self: flex-start; min-width: 56px; height: 56px; padding: 0 14px; box-sizing: border-box; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; font: inherit; font-size: 22px; font-weight: 700; color: #fff">1–9</kbd>
+<p style="margin: 8px 0 0; font-size: 20px; font-weight: 700; letter-spacing: -.03em">자주 가는 곳 바로 열기</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #98989d">순서대로 번호가 붙어요. 숫자 하나면 새 탭으로 열려요.</p>
+</div>
+<div class="keycard" style="border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<kbd class="cap" style="align-self: flex-start; min-width: 56px; height: 56px; padding: 0 14px; box-sizing: border-box; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; font: inherit; font-size: 22px; font-weight: 700; color: #fff">/</kbd>
+<p style="margin: 8px 0 0; font-size: 20px; font-weight: 700; letter-spacing: -.03em">검색창으로</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #98989d">마우스 없이 바로 Google 검색을 시작해요. 결과는 새 탭에서 열려요.</p>
+</div>
+<div class="keycard" style="border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<kbd class="cap" style="align-self: flex-start; min-width: 56px; height: 56px; padding: 0 14px; box-sizing: border-box; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; font: inherit; font-size: 22px; font-weight: 700; color: #fff">Esc</kbd>
+<p style="margin: 8px 0 0; font-size: 20px; font-weight: 700; letter-spacing: -.03em">나가기와 취소</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #98989d">검색창과 메모에서 빠져나오고, 입력 중인 양식을 취소하고, 설정을 닫아요.</p>
+</div>
+</div>
+</section>
+
+<!-- 개인정보 -->
+<section id="privacy" class="sheet" aria-labelledby="p-title">
+<div class="perf" aria-hidden="true"></div>
+<div style="padding: clamp(56px,8vw,112px) clamp(24px,6vw,96px); display: flex; flex-wrap: wrap; gap: clamp(40px,6vw,96px)">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p class="eyebrow">개인정보</p>
+<h2 id="p-title" class="h2">기록은 당신의<br>브라우저에만.</h2>
+<p class="lead">메모, 고친 사이트 목록, 기념일과 D-day, 설정은 모두 이 브라우저의 localStorage에만 저장돼요. 공개 저장소에는 아무것도 올라가지 않아요. 밖으로 나가는 건 아래 두 가지뿐이에요.</p>
+<div data-watch="priv" class="idle" aria-hidden="true" style="background: #f5f5f7; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: 999px; background: #1d1d1f; color: #fff; font-size: 13px; font-weight: 700"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>내 브라우저</span>
+<span style="font-size: 13px; color: #636366">메모 · 기념일 · D-day · 설정은 여기 머물러요</span>
+</div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px">
+<div><div class="line"><span class="run"><i></i></span></div><span style="display: block; margin-top: 4px; font-size: 12px; color: #636366">날씨 · 도시 이름과 위도·경도만</span></div>
+<span style="height: 30px; padding: 0 12px; border-radius: 999px; background: #fff; border: 1px solid #d2d2d7; display: inline-flex; align-items: center; font-size: 13px; font-weight: 600; color: #3a3a3c">Open-Meteo</span>
+</div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px">
+<div><div class="line"><span class="run" style="animation-delay: 1.3s"><i></i></span></div><span style="display: block; margin-top: 4px; font-size: 12px; color: #636366">아이콘 · 사이트 도메인 이름만</span></div>
+<span style="height: 30px; padding: 0 12px; border-radius: 999px; background: #fff; border: 1px solid #d2d2d7; display: inline-flex; align-items: center; font-size: 13px; font-weight: 600; color: #3a3a3c">DuckDuckGo</span>
+</div>
+</div>
+</div>
+<div style="flex: 1 1 460px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; padding: 24px 0; border-top: 1px solid #e5e5ea">
+<span style="flex: 1 1 200px; font-size: 18px; font-weight: 700; letter-spacing: -.02em">메모 · 기념일 · 설정</span>
+<span class="chip" style="height: 30px; font-size: 13px; font-weight: 600; background: #e3f3e6; color: #1d6b2e">내 브라우저</span>
+<p style="flex: 1 1 100%; margin: 0; font-size: 15px; line-height: 1.6; color: #6e6e73">localStorage에만 저장돼요. 기기 간 동기화도, 서버 업로드도 없어요.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; padding: 24px 0; border-top: 1px solid #e5e5ea">
+<span style="flex: 1 1 200px; font-size: 18px; font-weight: 700; letter-spacing: -.02em">날씨</span>
+<span class="chip" style="height: 30px; font-size: 13px; font-weight: 600">Open-Meteo</span>
+<p style="flex: 1 1 100%; margin: 0; font-size: 15px; line-height: 1.6; color: #6e6e73">검색한 도시 이름과 고른 도시의 위도·경도만 보내요. 내 위치는 묻지 않아요.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; padding: 24px 0; border-top: 1px solid #e5e5ea">
+<span style="flex: 1 1 200px; font-size: 18px; font-weight: 700; letter-spacing: -.02em">사이트 아이콘</span>
+<span class="chip" style="height: 30px; font-size: 13px; font-weight: 600">DuckDuckGo</span>
+<p style="flex: 1 1 100%; margin: 0; font-size: 15px; line-height: 1.6; color: #6e6e73">사이트의 도메인 이름만 보내요. 192.168… 이나 .local 같은 내부망 주소는 보내지 않고 이름 첫 글자를 보여 줘요.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; padding: 24px 0; border-top: 1px solid #e5e5ea">
+<span style="flex: 1 1 200px; font-size: 18px; font-weight: 700; letter-spacing: -.02em">비밀번호 같은 비밀</span>
+<span class="chip" style="height: 30px; font-size: 13px; font-weight: 600; background: #fde4e4; color: #a30000">적지 마세요</span>
+<p style="flex: 1 1 100%; margin: 0; font-size: 15px; line-height: 1.6; color: #6e6e73">메모는 암호화되지 않아요. 한두 줄 할 일 정도만 적어 주세요.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 시작 페이지로 설정 -->
+<section id="start" aria-labelledby="s-title" style="padding: clamp(96px,12vw,160px) 0; display: flex; flex-direction: column; gap: 56px">
+<div style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 20px">
+<p class="eyebrow" style="color: #98989d">시작하기</p>
+<h2 id="s-title" class="h2" style="color: #f5f5f7">브라우저를 켜면<br>바로 오늘이 보이게.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
+<div style="background: #141414; border-radius: 24px; padding: clamp(28px,4vw,40px); display: flex; flex-direction: column; gap: 20px">
+<h3 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -.03em">Chrome</h3>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 20px">
+<li style="display: flex; gap: 16px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #2c2c2e; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">1</span><p style="margin: 2px 0 0; font-size: 16px; line-height: 1.6; color: #c7c7cc">설정 → 시작 그룹 → 특정 페이지 또는 페이지 모음 열기를 골라요.</p></li>
+<li style="display: flex; gap: 16px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #2c2c2e; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">2</span><p style="margin: 2px 0 0; font-size: 16px; line-height: 1.6; color: #c7c7cc">새 페이지 추가에 데이플립 주소(<a href="https://moeyo777.github.io/DayFlip/" style="color: #f5f5f7">moeyo777.github.io/DayFlip</a>)를 붙여 넣어요.</p></li>
+</ol>
+</div>
+<div style="background: #141414; border-radius: 24px; padding: clamp(28px,4vw,40px); display: flex; flex-direction: column; gap: 20px">
+<h3 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -.03em">Edge</h3>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 20px">
+<li style="display: flex; gap: 16px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #2c2c2e; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">1</span><p style="margin: 2px 0 0; font-size: 16px; line-height: 1.6; color: #c7c7cc">설정 → 시작, 홈 및 새 탭 → Edge가 시작될 때 → 다음 페이지 열기를 골라요.</p></li>
+<li style="display: flex; gap: 16px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #2c2c2e; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">2</span><p style="margin: 2px 0 0; font-size: 16px; line-height: 1.6; color: #c7c7cc">새 페이지 추가에 데이플립 주소(<a href="https://moeyo777.github.io/DayFlip/" style="color: #f5f5f7">moeyo777.github.io/DayFlip</a>)를 붙여 넣어요.</p></li>
+</ol>
+</div>
+</div>
+</section>
+
+<!-- 마지막 CTA -->
+<section class="sheet" aria-labelledby="cta-title">
+<div class="perf" aria-hidden="true"></div>
+<div style="padding: clamp(72px,10vw,136px) clamp(24px,6vw,96px); display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
+<div aria-hidden="true" style="width: 120px; margin-bottom: 16px">
+<div style="height: 12px; background: #1d1d1f; border-radius: 6px 6px 0 0"></div>
+<div style="background: #f5f5f7; padding: 12px 0 14px; border-radius: 0 0 10px 10px">
+<div style="font-size: 12px; font-weight: 600; color: #6e6e73">내일</div>
+<div data-d="tmrw.day" data-c="tmrw" style="font-size: 60px; font-weight: 800; letter-spacing: -.06em; line-height: 1"></div>
+<div data-d="tmrw.weekday" data-c="tmrw" style="font-size: 13px; font-weight: 700"></div>
+</div>
+</div>
+<p id="left-line" hidden style="margin: -8px 0 0; font-size: 14px; font-weight: 600; color: #6e6e73; font-variant-numeric: tabular-nums">다음 장까지 <span data-d="left"></span></p>
+<h2 id="cta-title" class="h2">내일 아침,<br>첫 장을 넘겨 보세요.</h2>
+<p class="lead" style="max-width: 520px">무료이고, 소스는 전부 공개돼 있어요. HTML 파일 하나라서 색도, 사이트 목록도, 공휴일도 직접 고쳐 쓸 수 있어요.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px">
+<a class="btn btn-dark" href="https://moeyo777.github.io/DayFlip/">데이플립 열기</a>
+<a class="btn btn-light" href="https://github.com/Moeyo777/DayFlip">GitHub에서 소스 보기</a>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faq-title" style="padding: clamp(96px,12vw,160px) 0 clamp(72px,8vw,112px); display: flex; flex-wrap: wrap; gap: clamp(40px,6vw,96px)">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
+<h2 id="faq-title" class="h2" style="color: #f5f5f7">자주 묻는<br>질문</h2>
+<p class="lead" style="color: #98989d">더 궁금한 건 저장소에 남겨 주세요. 사용법과 고쳐 쓰는 법은 README에 적혀 있어요.</p>
+<a class="btn btn-ghost" href="https://github.com/Moeyo777/DayFlip/issues">GitHub에 질문 남기기</a>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<details style="background: #141414; border-radius: 18px"><summary style="display: flex; align-items: center; gap: 16px; min-height: 64px; padding: 0 24px; font-size: 16px; font-weight: 600"><svg class="plus" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#98989d" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M8 2v12M2 8h12"></path></svg><span>앱을 설치해야 하나요?</span></summary><p style="margin: 0; padding: 0 24px 22px 56px; font-size: 15px; line-height: 1.7; color: #98989d">아니요. 웹 페이지라서 주소만 열면 돼요. 가입도 필요 없어요.</p></details>
+<details style="background: #141414; border-radius: 18px"><summary style="display: flex; align-items: center; gap: 16px; min-height: 64px; padding: 0 24px; font-size: 16px; font-weight: 600"><svg class="plus" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#98989d" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M8 2v12M2 8h12"></path></svg><span>메모는 언제 사라지나요?</span></summary><p style="margin: 0; padding: 0 24px 22px 56px; font-size: 15px; line-height: 1.7; color: #98989d">자정이 지나면 그날의 종이와 함께 지워져요. 오래 남길 내용은 다른 곳에 적어 두세요.</p></details>
+<details style="background: #141414; border-radius: 18px"><summary style="display: flex; align-items: center; gap: 16px; min-height: 64px; padding: 0 24px; font-size: 16px; font-weight: 600"><svg class="plus" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#98989d" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M8 2v12M2 8h12"></path></svg><span>영어로도 쓸 수 있나요?</span></summary><p style="margin: 0; padding: 0 24px 22px 56px; font-size: 15px; line-height: 1.7; color: #98989d">설정에서 한국어와 English를 고를 수 있고, 처음엔 브라우저 언어를 따라가요. 공휴일을 따를 달력 나라는 언어와 따로 골라요.</p></details>
+<details style="background: #141414; border-radius: 18px"><summary style="display: flex; align-items: center; gap: 16px; min-height: 64px; padding: 0 24px; font-size: 16px; font-weight: 600"><svg class="plus" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#98989d" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M8 2v12M2 8h12"></path></svg><span>다른 기기와 동기화되나요?</span></summary><p style="margin: 0; padding: 0 24px 22px 56px; font-size: 15px; line-height: 1.7; color: #98989d">아니요. 모든 기록은 그 브라우저에만 저장돼요. 다른 컴퓨터에서는 새로 설정해야 해요.</p></details>
+<details style="background: #141414; border-radius: 18px"><summary style="display: flex; align-items: center; gap: 16px; min-height: 64px; padding: 0 24px; font-size: 16px; font-weight: 600"><svg class="plus" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#98989d" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M8 2v12M2 8h12"></path></svg><span>휴대폰에서도 되나요?</span></summary><p style="margin: 0; padding: 0 24px 22px 56px; font-size: 15px; line-height: 1.7; color: #98989d">좁은 화면에서도 깨지지 않지만, 데스크톱 시작 페이지로 만들었어요.</p></details>
+<details style="background: #141414; border-radius: 18px"><summary style="display: flex; align-items: center; gap: 16px; min-height: 64px; padding: 0 24px; font-size: 16px; font-weight: 600"><svg class="plus" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#98989d" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M8 2v12M2 8h12"></path></svg><span>검색을 네이버로 바꿀 수 있나요?</span></summary><p style="margin: 0; padding: 0 24px 22px 56px; font-size: 15px; line-height: 1.7; color: #98989d">네. index.html 맨 위 보안 정책(CSP) 주석에 바꾸는 방법이 적혀 있어요.</p></details>
+</div>
+</section>
+</main>
+
+<!-- 흘러가는 날들: 오늘부터 3주, 화면 밖에선 멈춤 (JS가 채움) -->
+<div data-watch="marq" class="idle" aria-hidden="true" style="overflow: hidden; padding: 8px 0 64px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent)">
+<div class="marq" id="marq"></div>
+</div>
+
+<!-- 푸터 -->
+<footer class="wrap foot" style="border-top: 1px solid #1c1c1e; padding-top: 48px; padding-bottom: 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; font-size: 14px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 320px">
+<span style="font-size: 19px; font-weight: 800; letter-spacing: -.03em; color: #fff">DayFlip 데이플립</span>
+<span style="color: #98989d">하루를 한 장씩 넘기는 시작 페이지.</span>
+<span style="color: #8e8e93">© 2026 DayFlip</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: clamp(32px,6vw,96px)">
+<nav aria-label="페이지" style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-weight: 700; color: #fff">페이지</span>
+<a href="#features">기능</a><a href="#privacy">개인정보</a><a href="#start">시작하기</a><a href="#faq">FAQ</a>
+</nav>
+<nav aria-label="만든 재료" style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-weight: 700; color: #fff">만든 재료</span>
+<a href="https://github.com/orioncactus/pretendard">Pretendard (OFL)</a>
+<a href="https://open-meteo.com/">Open-Meteo 날씨 (CC BY 4.0)</a>
+<a href="https://www.geonames.org/">GeoNames 도시 검색</a>
+<a href="https://duckduckgo.com">DuckDuckGo 아이콘</a>
+</nav>
+</div>
+</footer>
+
+</body>
+</html>
