@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://moeyo777.github.io/DayFlip/landing/sitemap.xml
+Sitemap: https://dayflip.pages.dev/sitemap.xml

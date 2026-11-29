@@ -2,12 +2,14 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<!-- 예전 GitHub 주소로 들어오면 Cloudflare 주소로 넘긴다 (같은 파일이 두 곳에서 열려서 github.io일 때만) -->
+<script>if (location.hostname.endsWith('github.io')) location.replace('https://dayflip.pages.dev/' + location.hash);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="E2O-VH_LSyR2DL0yGxO9_ZtoKNfQZp9TDc6WaU_8j5c">
 <title>데이플립 DayFlip · 하루 한 장 넘기는 일력 시작 페이지</title>
 <meta name="description" content="데이플립은 벽에 걸린 일력처럼 생긴 무료 브라우저 시작 페이지예요. 날짜와 음력, 시계와 날씨, 공휴일과 D-day, 검색창과 자주 가는 곳을 종이 한 장에 모았어요. 설치·가입 없이, 기록은 내 브라우저에만.">
-<!-- 주소를 옮기면(예: Cloudflare) 이 파일과 sitemap.xml, robots.txt 의 https://moeyo777.github.io/DayFlip/landing/ 을 모두 바꾸세요 -->
-<link rel="canonical" href="https://moeyo777.github.io/DayFlip/landing/">
+<!-- 주소를 옮기면(예: 도메인 구입) 이 파일과 sitemap.xml, robots.txt 의 https://dayflip.pages.dev/ 을 모두 바꾸세요 -->
+<link rel="canonical" href="https://dayflip.pages.dev/">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
@@ -17,8 +19,8 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="데이플립 · 새 탭을 열 때마다 오늘 한 장">
 <meta property="og:description" content="일력처럼 하루 한 장 넘기는 무료 브라우저 시작 페이지. 음력·공휴일·날씨·D-day를 종이 한 장에.">
-<meta property="og:url" content="https://moeyo777.github.io/DayFlip/landing/">
-<meta property="og:image" content="https://moeyo777.github.io/DayFlip/landing/og.png">
+<meta property="og:url" content="https://dayflip.pages.dev/">
+<meta property="og:image" content="https://dayflip.pages.dev/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="데이플립 일력 종이와 '새 탭을 열 때마다 오늘 한 장' 문구">
@@ -40,7 +42,7 @@
   "inLanguage": ["ko", "en"],
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
-  "image": "https://moeyo777.github.io/DayFlip/landing/og.png",
+  "image": "https://dayflip.pages.dev/og.png",
   "sameAs": ["https://github.com/Moeyo777/DayFlip"]
 }
 </script>
