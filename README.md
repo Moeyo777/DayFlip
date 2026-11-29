@@ -80,7 +80,7 @@ Everything lives in a single `index.html`, with comments (in Korean) explaining 
 ## Built with
 
 - One HTML, CSS and JavaScript file. No build step.
-- Font: [Pretendard](https://github.com/orioncactus/pretendard) (SIL Open Font License)
+- Fonts: [Inter Tight](https://fonts.google.com/specimen/Inter+Tight) and [Noto Sans KR](https://fonts.google.com/noto/specimen/Noto+Sans+KR) via Google Fonts (SIL Open Font License)
 - Site icons: [DuckDuckGo](https://duckduckgo.com) icon service
 - Lunar dates: the browser's built-in Korean lunar calendar (`ko-KR-u-ca-dangi`)
 - Weather data by [Open-Meteo.com](https://open-meteo.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))

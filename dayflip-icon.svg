@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="데이플립">
+  <!-- 데이플립 아이콘: 소개 모션 마지막 장면의 일력 로고를 흑백으로.
+       숫자는 직선과 반원으로 그렸고, 가운데 가로 틈은 일력 한 장이 넘어가는 자리 -->
+  <rect width="512" height="512" rx="112" fill="#0A0A0A"/>
+  <rect x="106" y="86" width="300" height="340" rx="32" fill="none" stroke="#FFFFFF" stroke-width="16"/>
+  <path d="M106 150V118A32 32 0 0 1 138 86H374A32 32 0 0 1 406 118V150Z" fill="#FFFFFF"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="26">
+    <path d="M150 231H200.5A28.5 28.5 0 0 1 200.5 288H180M200.5 288A28.5 28.5 0 0 1 200.5 345H150"/>
+    <path d="M270 231H320.5A28.5 28.5 0 0 1 340.3 280L280 345H362"/>
+  </g>
+  <rect x="140" y="284" width="232" height="8" fill="#0A0A0A"/>
+</svg>
